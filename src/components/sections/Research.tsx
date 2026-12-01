@@ -37,13 +37,13 @@ export function Research() {
             )}
             <CardHeader className="pb-2">
               <div className="flex flex-wrap items-center gap-2 mb-1">
-                <Badge variant="outline" className="text-xs font-mono">
+                <Badge variant="outline" className="text-sm font-mono">
                   {typeLabel[item.type]}
                 </Badge>
-                <span className="text-xs text-muted-foreground">{item.year}</span>
+                <span className="text-sm text-muted-foreground">{item.year}</span>
               </div>
               <h3 className="text-lg font-semibold leading-tight pr-8">{item.title}</h3>
-              <p className="text-sm text-muted-foreground">
+              <p className="text-base text-muted-foreground">
                 {item.authors.map((author, i) => (
                   <span key={i}>
                     {author === personalInfo.name ? (
@@ -59,12 +59,12 @@ export function Research() {
               </p>
             </CardHeader>
             <CardContent className="space-y-3">
-              <p className="text-sm text-muted-foreground leading-relaxed">
+              <p className="text-base text-muted-foreground leading-relaxed">
                 {item.description}
               </p>
               <div className="flex flex-wrap gap-1.5">
                 {item.tags.map((tag) => (
-                  <Badge key={tag} variant="secondary" className="text-xs">
+                  <Badge key={tag} variant="secondary" className="text-sm">
                     {tag}
                   </Badge>
                 ))}

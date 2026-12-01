@@ -14,6 +14,13 @@ const ALIGNMENT_LAB_LOGO =
   "https://alignment.lab.gmu.edu/_next/image?url=%2Flogo4.png&w=384&q=75";
 
 const companyLogos: Record<string, CompanyLogoSource[]> = {
+  "BlueDot Impact": [
+    {
+      alt: "BlueDot Impact logo",
+      src: "/logos/bluedot.png",
+      imageClassName: "p-1",
+    },
+  ],
   "GFT Technologies (Google Public Sector)": [
     {
       alt: "GFT Technologies logo",
@@ -55,7 +62,7 @@ const companyLogos: Record<string, CompanyLogoSource[]> = {
   "MLOps Club": [
     {
       alt: "MLOps Club logo",
-      src: "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/dVqELHyFdOxsCj6ICaYG/media/683ff6fbd77c6260053b675d.png",
+      src: "/logos/mlops.webp",
       imageClassName: "p-0.5",
     },
   ],

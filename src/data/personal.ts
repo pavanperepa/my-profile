@@ -19,13 +19,6 @@ export interface Education {
   endDate: string;
 }
 
-export interface Venture {
-  name: string;
-  url: string;
-  location: string;
-  summary: string;
-}
-
 export interface PersonalInfo {
   name: string;
   tagline: string;
@@ -34,7 +27,6 @@ export interface PersonalInfo {
   resumeUrl?: string;
   socialLinks: SocialLink[];
   education: Education;
-  venture: Venture;
 }
 
 export const personalInfo: PersonalInfo = {
@@ -66,12 +58,5 @@ export const personalInfo: PersonalInfo = {
     location: "Fairfax, VA",
     startDate: "Aug 2022",
     endDate: "May 2026",
-  },
-  venture: {
-    name: "Enerze",
-    url: "https://www.enerze.in",
-    location: "Hyderabad, India",
-    summary:
-      "One person, every layer — architected the platform, ships the code, and manages supplier relationships and on-ground logistics in Hyderabad. Often from 9,000 miles away.",
   },
 };

@@ -27,11 +27,11 @@ export function Certifications() {
             <div className="min-w-0 flex-1">
               <div className="flex flex-wrap items-center gap-2">
                 <span className="font-semibold">{cert.name}</span>
-                <Badge variant="default" className="text-xs">
+                <Badge variant="default" className="text-sm">
                   Certified
                 </Badge>
               </div>
-              <p className="text-sm text-muted-foreground">
+              <p className="text-base text-muted-foreground">
                 {cert.issuer} &middot; {cert.date}
               </p>
             </div>

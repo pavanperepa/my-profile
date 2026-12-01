@@ -18,7 +18,7 @@ export function Hero() {
       className="relative min-h-screen flex flex-col items-start justify-center px-4 pt-16"
     >
       <div className="max-w-5xl w-full mx-auto">
-        <p className="font-mono text-sm text-muted-foreground mb-3 tracking-widest uppercase">
+        <p className="font-mono text-base text-muted-foreground mb-3 tracking-widest uppercase">
           Hi, I&apos;m
         </p>
         <h1 className="text-5xl md:text-7xl font-bold tracking-tight mb-4 leading-none">

@@ -39,18 +39,18 @@ export function News() {
               i < sorted.length - 1 ? "border-b border-border" : ""
             }`}
           >
-            <span className="text-sm text-muted-foreground font-mono shrink-0 w-28">
+            <span className="text-base text-muted-foreground font-mono shrink-0 w-28">
               {item.date}
             </span>
             <div className="flex flex-col sm:flex-row sm:items-start gap-2 flex-1">
               <Badge
                 variant={categoryVariant[item.category]}
-                className="text-xs w-fit shrink-0"
+                className="text-sm w-fit shrink-0"
               >
                 {categoryLabel[item.category]}
               </Badge>
               <div className="space-y-0.5">
-                <p className="text-sm leading-relaxed">
+                <p className="text-base leading-relaxed">
                   {item.headline}
                   {item.url && (
                     <a
@@ -64,7 +64,7 @@ export function News() {
                   )}
                 </p>
                 {item.detail && (
-                  <p className="text-xs text-muted-foreground">{item.detail}</p>
+                  <p className="text-sm text-muted-foreground">{item.detail}</p>
                 )}
               </div>
             </div>

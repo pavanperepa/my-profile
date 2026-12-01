@@ -23,9 +23,11 @@ export const experienceItems: ExperienceItem[] = [
     startDate: "May 2026",
     endDate: "Present",
     description: [
-      "Data science and AI.",
+      "Building conversational AI systems for members, with a focus on keeping them reliable and safe in production.",
+      "Working on AI safety: guardrails, red-teaming and policy-compliance checks for LLM-powered assistants.",
+      "Designing evaluation frameworks (evals) that measure helpfulness, groundedness and safety before and after release.",
     ],
-    techStack: ["Python", "Machine Learning", "Generative AI", "Data Science"],
+    techStack: ["Conversational AI", "AI Safety", "LLM Evals", "Guardrails", "Python", "Generative AI"],
     companyUrl: "https://www.usaa.com",
     logoUrl: "/logos/usaa.png",
     category: "industry",
@@ -43,7 +45,7 @@ export const experienceItems: ExperienceItem[] = [
     ],
     techStack: ["FastAPI", "PostgreSQL", "LangGraph", "GCP", "Cloud Run", "Document AI", "Gemini"],
     companyUrl: "https://www.gft.com",
-    logoUrl: "https://logo.clearbit.com/gft.com",
+    logoUrl: "/logos/gft.png",
     category: "industry",
   },
   {
@@ -58,7 +60,7 @@ export const experienceItems: ExperienceItem[] = [
     ],
     techStack: ["Python", "TF-IDF", "spaCy", "Embeddings", "Gemini", "HDBSCAN", "BigQuery"],
     companyUrl: "https://www.usaa.com",
-    logoUrl: "https://logo.clearbit.com/usaa.com",
+    logoUrl: "/logos/usaa.png",
     category: "industry",
   },
   {
@@ -73,7 +75,6 @@ export const experienceItems: ExperienceItem[] = [
     ],
     techStack: ["CLIP", "FAISS", "LangChain", "OpenAI", "Python", "FastAPI"],
     companyUrl: "https://www.ford.com",
-    logoUrl: "https://logo.clearbit.com/ford.com",
     category: "industry",
   },
 
@@ -89,7 +90,6 @@ export const experienceItems: ExperienceItem[] = [
       "Supporting students in algorithm design, complexity analysis, and problem-solving for Analysis of Algorithms.",
     ],
     techStack: ["Algorithms", "Data Structures", "Complexity Theory"],
-    logoUrl: "https://logo.clearbit.com/gmu.edu",
     category: "teaching",
   },
   {
@@ -117,7 +117,6 @@ export const experienceItems: ExperienceItem[] = [
       "Independently taught Calculus 1, covering limits, derivatives, and integrals for a full semester.",
     ],
     techStack: ["Calculus", "Instruction", "Curriculum Design"],
-    logoUrl: "https://logo.clearbit.com/gmu.edu",
     category: "teaching",
   },
 
@@ -134,7 +133,7 @@ export const experienceItems: ExperienceItem[] = [
     ],
     techStack: ["AI Safety", "Alignment", "Interpretability"],
     companyUrl: "https://bluedot.org/courses/technical-ai-safety",
-    logoUrl: "https://media.licdn.com/dms/image/v2/D4E0BAQF7arWAUgJ1Tw/company-logo_200_200/company-logo_200_200/0/1695986415849/bluedotimpact_logo?e=2147483647&v=beta&t=EDzpOEwAEpV56ccmh-KYfJ8iyGG02T_Ab4xuTTp7B2Y",
+    logoUrl: "/logos/bluedot.png",
     category: "research",
   },
   {
@@ -148,7 +147,6 @@ export const experienceItems: ExperienceItem[] = [
       "Built the application and multi-agent orchestration stack for MathVC and supported VLM benchmarking workflows for hard STEM reasoning research.",
     ],
     techStack: ["LangChain", "LangGraph", "OpenAI APIs", "Python", "FastAPI"],
-    logoUrl: "https://logo.clearbit.com/gmu.edu",
     category: "research",
   },
   {
@@ -162,7 +160,6 @@ export const experienceItems: ExperienceItem[] = [
       "Supported dataset curation, robot vision tasks, and multimodal evaluation workflows for multi-robot public-safety video sensemaking research.",
     ],
     techStack: ["Python", "Multimodal Models", "Video Understanding", "Prompt Engineering"],
-    logoUrl: "https://logo.clearbit.com/gmu.edu",
     category: "research",
   },
 ];

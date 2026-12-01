@@ -31,7 +31,7 @@ export function NewsSidebar() {
   return (
     <div id="news" className="py-20 pr-4">
       <h2 className="text-xl font-bold tracking-tight mb-1">News</h2>
-      <p className="text-sm text-muted-foreground mb-4">What&apos;s been happening.</p>
+      <p className="text-base text-muted-foreground mb-4">What&apos;s been happening.</p>
       <div className="h-px bg-border mb-6" />
       <div className="space-y-0">
         {sorted.map((item, i) => (
@@ -40,17 +40,17 @@ export function NewsSidebar() {
             className={`py-3.5 ${i < sorted.length - 1 ? "border-b border-border" : ""}`}
           >
             <div className="flex items-center gap-2 mb-1">
-              <span className="text-xs text-muted-foreground font-mono">
+              <span className="text-sm text-muted-foreground font-mono">
                 {item.date}
               </span>
               <Badge
                 variant={categoryVariant[item.category]}
-                className="text-[10px] px-1.5 py-0"
+                className="text-xs px-1.5 py-0"
               >
                 {categoryLabel[item.category]}
               </Badge>
             </div>
-            <p className="text-xs leading-relaxed text-muted-foreground">
+            <p className="text-sm leading-relaxed text-muted-foreground">
               {item.headline}
               {item.url && (
                 <a
@@ -64,7 +64,7 @@ export function NewsSidebar() {
               )}
             </p>
             {item.detail && (
-              <p className="text-[11px] text-muted-foreground/70 mt-0.5">{item.detail}</p>
+              <p className="text-xs text-muted-foreground/70 mt-0.5">{item.detail}</p>
             )}
           </div>
         ))}

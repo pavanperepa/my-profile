@@ -19,9 +19,9 @@ function TimelineItem({ item }: { item: (typeof experienceItems)[number] }) {
           />
           <div className="min-w-0">
             <div className="flex flex-wrap items-center gap-2">
-              <h3 className="text-base font-semibold leading-tight">{item.role}</h3>
+              <h3 className="text-lg font-semibold leading-snug">{item.role}</h3>
               {item.endDate === "Present" && (
-                <Badge variant="default" className="text-xs">
+                <Badge variant="default" className="text-sm">
                   Current
                 </Badge>
               )}
@@ -44,25 +44,25 @@ function TimelineItem({ item }: { item: (typeof experienceItems)[number] }) {
               <span>{item.location}</span>
               <span>&middot;</span>
               <span>
-                {item.startDate} &ndash; {item.endDate}
+                {item.startDate ? `${item.startDate} – ${item.endDate}` : `Until ${item.endDate}`}
               </span>
             </div>
           </div>
         </div>
       </div>
 
-      <ul className="mb-3 space-y-1">
+      <ul className="mb-4 mt-3 space-y-2">
         {item.description.map((point, index) => (
-          <li key={index} className="flex gap-2 text-sm text-muted-foreground">
-            <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-muted-foreground/60" />
+          <li key={index} className="flex gap-3 text-base leading-7 text-foreground/80">
+            <span className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-muted-foreground/60" />
             <span>{point}</span>
           </li>
         ))}
       </ul>
 
-      <div className="flex flex-wrap gap-1.5">
+      <div className="flex flex-wrap gap-2">
         {item.techStack.map((tech) => (
-          <Badge key={tech} variant="secondary" className="text-xs">
+          <Badge key={tech} variant="secondary" className="text-sm">
             {tech}
           </Badge>
         ))}
@@ -98,31 +98,31 @@ export function Experience() {
 
   return (
     <SectionWrapper id="experience" title="Experience">
-      <div className="relative mb-12 space-y-8 border-l border-border pl-6">
+      <div className="relative mb-12 space-y-12 border-l border-border pl-6">
         {industry.map((item) => (
           <TimelineItem key={item.id} item={item} />
         ))}
       </div>
 
       <div className="mb-6 flex items-center gap-3">
-        <p className="shrink-0 text-sm font-semibold uppercase tracking-wider text-muted-foreground">
+        <p className="shrink-0 text-base font-semibold uppercase tracking-wider text-muted-foreground">
           Research
         </p>
         <Separator />
       </div>
-      <div className="relative mb-12 space-y-8 border-l border-border pl-6">
+      <div className="relative mb-12 space-y-12 border-l border-border pl-6">
         {research.map((item) => (
           <TimelineItem key={item.id} item={item} />
         ))}
       </div>
 
       <div className="mb-6 flex items-center gap-3">
-        <p className="shrink-0 text-sm font-semibold uppercase tracking-wider text-muted-foreground">
+        <p className="shrink-0 text-base font-semibold uppercase tracking-wider text-muted-foreground">
           Teaching
         </p>
         <Separator />
       </div>
-      <div className="relative space-y-8 border-l border-border pl-6">
+      <div className="relative space-y-12 border-l border-border pl-6">
         {teaching.map((item) => (
           <TimelineItem key={item.id} item={item} />
         ))}

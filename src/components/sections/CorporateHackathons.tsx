@@ -43,15 +43,15 @@ export function CorporateHackathons() {
                 />
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="text-sm font-medium text-muted-foreground">
+                    <span className="text-base font-medium text-muted-foreground">
                       {item.organizer}
                     </span>
-                    <span className="text-xs text-muted-foreground">
+                    <span className="text-sm text-muted-foreground">
                       &middot; {item.year}
                     </span>
                     <Badge
                       variant={placementVariant[item.placement]}
-                      className="ml-auto text-xs"
+                      className="ml-auto text-sm"
                     >
                       {item.placement}
                     </Badge>
@@ -59,17 +59,17 @@ export function CorporateHackathons() {
                 </div>
               </div>
               <h3 className="text-lg font-semibold">{item.event}</h3>
-              <p className="text-sm font-medium text-muted-foreground">
+              <p className="text-base font-medium text-muted-foreground">
                 Project: {item.projectName}
               </p>
             </CardHeader>
             <CardContent className="space-y-3">
-              <p className="text-sm leading-relaxed text-muted-foreground">
+              <p className="text-base leading-relaxed text-muted-foreground">
                 {item.description}
               </p>
               <div className="flex flex-wrap gap-1.5">
                 {item.techStack.map((tech) => (
-                  <Badge key={tech} variant="secondary" className="text-xs">
+                  <Badge key={tech} variant="secondary" className="text-sm">
                     {tech}
                   </Badge>
                 ))}

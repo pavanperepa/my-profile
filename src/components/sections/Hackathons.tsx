@@ -50,7 +50,7 @@ export function Hackathons() {
                 />
                 <Badge
                   variant={placementVariant[item.placement]}
-                  className="text-xs ml-auto"
+                  className="text-sm ml-auto"
                 >
                   {item.placement}
                 </Badge>
@@ -58,13 +58,13 @@ export function Hackathons() {
               <h3 className="text-base font-semibold leading-tight mt-2">
                 {item.projectName}
               </h3>
-              <div className="text-xs text-muted-foreground">
+              <div className="text-sm text-muted-foreground">
                 {item.event} · {item.year}
               </div>
               {item.track && (
                 <div className="flex flex-wrap gap-1 mt-1">
                   {item.track.split("·").map((t) => (
-                    <Badge key={t} variant="outline" className="text-xs font-normal">
+                    <Badge key={t} variant="outline" className="text-sm font-normal">
                       {t.trim()}
                     </Badge>
                   ))}
@@ -72,13 +72,13 @@ export function Hackathons() {
               )}
             </CardHeader>
             <CardContent className="flex flex-col flex-1 gap-3">
-              <p className="text-sm text-muted-foreground leading-relaxed">
+              <p className="text-base text-muted-foreground leading-relaxed">
                 {item.description}
               </p>
 
               <div className="flex flex-wrap gap-1.5 mt-auto">
                 {item.techStack.map((tech) => (
-                  <Badge key={tech} variant="secondary" className="text-xs">
+                  <Badge key={tech} variant="secondary" className="text-sm">
                     {tech}
                   </Badge>
                 ))}
@@ -86,7 +86,7 @@ export function Hackathons() {
 
               <div className="flex items-center justify-between pt-1">
                 {item.teamSize && (
-                  <span className="text-xs text-muted-foreground flex items-center gap-1">
+                  <span className="text-sm text-muted-foreground flex items-center gap-1">
                     <Users className="h-3 w-3" />
                     {item.teamSize} members
                   </span>
