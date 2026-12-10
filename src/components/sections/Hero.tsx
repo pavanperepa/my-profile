@@ -32,7 +32,7 @@ export function Hero() {
         </p>
         <div className="flex flex-wrap gap-3">
           {personalInfo.resumeUrl && (
-            <Button size="lg" render={<a href={personalInfo.resumeUrl} target="_blank" rel="noopener noreferrer" aria-label="Download resume" />}>
+            <Button size="lg" render={<a href={personalInfo.resumeUrl} download="saipavan-resume.pdf" aria-label="Download resume" />}>
               <Download className="mr-2 h-4 w-4" aria-hidden="true" />
               Resume
             </Button>

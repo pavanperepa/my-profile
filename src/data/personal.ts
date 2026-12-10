@@ -34,7 +34,7 @@ export const personalInfo: PersonalInfo = {
   tagline: "AI / NLP Engineer · CS @ George Mason University",
   bio: "Applied AI and NLP engineer with experience building retrieval, document-intelligence, multimodal, and evaluation systems across industry and research settings.",
   avatarUrl: "/avatar.jpg",
-  resumeUrl: "/resume.pdf",
+  resumeUrl: "/saipavan-resume.pdf",
   socialLinks: [
     {
       platform: "github",
